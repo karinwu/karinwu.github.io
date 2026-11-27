@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects – Karin Wu</title>
+  <meta name="description" content="Projects by Karin Wu.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="site-name" href="index.html">Karin Wu</a>
+      <nav>
+        <a href="index.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="resume.html">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Projects</h1>
+    <p class="muted">A selection of my work. More on <a href="https://github.com/karinwu">GitHub</a>.</p>
+
+    <div class="cards">
+      <article class="card">
+        <h3>short-term-forecast</h3>
+        <p>
+          A reproducible MLOps framework for forecasting short-term electricity consumption, comparing
+          NeuralProphet with a temporal graph neural network (A3T-GCN), with experiments tracked in MLflow.
+        </p>
+        <ul class="tags">
+          <li>Python</li>
+          <li>PyTorch Lightning</li>
+          <li>NeuralProphet</li>
+          <li>MLflow</li>
+        </ul>
+        <a href="https://github.com/karinwu/short-term-forecast">View repo →</a>
+      </article>
+
+      <article class="card">
+        <h3>llm-permit-insights-pipeline</h3>
+        <p>
+          A retrieval-augmented generation (RAG) pipeline for asking questions about permit data. It runs
+          the phi3 LLM locally with Ollama and uses Elasticsearch for retrieval, all in Docker.
+        </p>
+        <ul class="tags">
+          <li>Python</li>
+          <li>RAG</li>
+          <li>Ollama</li>
+          <li>Elasticsearch</li>
+          <li>Docker</li>
+        </ul>
+        <a href="https://github.com/karinwu/llm-permit-insights-pipeline">View repo →</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Karin Wu</div>
+  </footer>
+</body>
+</html>
