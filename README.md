@@ -9,4 +9,3 @@ Plain HTML/CSS served by GitHub Pages from `main`; no build step.
 - `resume.html` – Resume (`resume.pdf` is the download)
 - `styles.css` – shared styles (light/dark automatic)
 
-Preview locally: `python3 -m http.server` and open http://localhost:8000
