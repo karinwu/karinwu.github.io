@@ -59,7 +59,8 @@ nav a {
 nav a:hover { color: var(--text); background: var(--surface); text-decoration: none; }
 nav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
 
-main { padding: 2.5rem 0 3rem; }
+/* main.container: beats .container's shorthand padding, which would zero these */
+main.container { padding-top: 2.5rem; padding-bottom: 3rem; }
 
 h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.25rem; }
 h2 {
@@ -118,6 +119,16 @@ h3 { font-size: 1.1rem; margin: 0; }
   border-radius: 10px;
 }
 .card p { margin: 0.5rem 0 0.9rem; }
+.card .embed {
+  display: block;
+  width: 100%;
+  height: 600px;
+  margin: 0 0 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+.card-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; }
 .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; margin: 0 0 1rem; list-style: none; }
 .tags li {
   font-size: 0.8rem;
